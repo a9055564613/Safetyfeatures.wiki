@@ -1,7 +1,13 @@
-因为工业界所考虑的标准、实现、安全等因素都满足了。 从算法实现角度，AES是十余种算法历时五年甄选后的胜出者。AES算法是均衡了软件实现、硬件实现、时-空资源占用等因素的最终方案。 从密码学角度，AES没有对未知数学问题的依赖，即为数学可证明的安全。 从产品角度，在AES算法被标准化后，很多硬件芯片和软件工具都实现了对AES的支持。因此应用AES有助于减少工作量和失误。 从安全角度，128位及以上AES还没有出现过破解。
+The standards, implementation, safety and other factors considered by the industry are satisfied.
+From the Angle of algorithm implementation, AES is the winner after five years of selection.
+AES algorithm is the final solution of software realization, hardware implementation, time-space resource occupancy and other factors.
+From the perspective of cryptography, AES does not rely on unknown mathematical problems, which is to prove the safety of mathematics.
+From the perspective of products, many hardware chips and software tools support AES after the AES algorithm is standardized.
+So applying AES can help reduce the amount of work and errors.
+From a security perspective, 128 bits and above AES have not yet been cracked.
 
-所以，在基于对称密钥的安全体系中，AES算法是“安全”的选择。
+Therefore, in the security system based on symmetric key, AES algorithm is a "safe" choice.
 
-例如，以下明文就是用aes加密过的了， 7EBYMC9UX2O17AU407APA3LYSQSGDHJR:8DuAJdYLH9ooR0a9GmdwtOS/onEpvv1bsLka2wxj2TCe153qwwgAiq2IeQVCZAjyYIF5bSY+W2W2b/bhJzbMBgj8IsRImLZqIq+VHlcXal6OWDtgozgpc628vv8RWUg1END
+For example, the following clear text is encrypted using aes, 7EBYMC9UX2O17AU407APA3LYSQSGDHJR:8DuAJdYLH9ooR0a9GmdwtOS/onEpvv1bsLka2wxj2TCe153qwwgAiq2IeQVCZAjyYIF5bSY+W2W2b/bhJzbMBgj8IsRImLZqIq+VHlcXal6OWDtgozgpc628vv8RWUg1END
 
-如果没有正确的密钥，想要还原出来的难度是很高的。
+If there is no correct key, it is very difficult to restore.
